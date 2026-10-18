@@ -1,0 +1,41 @@
+@WebAPI_HostAddress = http://localhost:5018
+
+GET {{WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+### CONSULTA CATEGORIA
+GET {{WebAPI_HostAddress}}/api/Categoria/ConsultarCategoria
+Accept: application/json
+
+### REGISTRO CATEGORIA
+POST {{WebAPI_HostAddress}}/api/Categoria/InsertarCategoria
+Content-Type : application/json
+Accept: application/json
+{
+  "nombre" : "Colores",
+  "descripcion" : "Colores LSM",
+  "color_hex" : "FFFFFF0",
+  "orden" : 1
+}
+
+### ACTUALIZAR CATEGORIA
+PUT {{WebAPI_HostAddress}}/api/Categoria/ActualizarCategoria
+Content-Type : application/json
+Accept: application/json
+{
+  "categoria_id" : 2,
+  "nombre" : "Colores",
+  "descripcion" : "Colores LSM",
+  "color_hex" : "FFFF0",
+  "orden" : 2
+}
+
+### ELIMINAR CATEGORIA 
+DELETE {{WebAPI_HostAddress}}/api/Categoria/EliminarCategoria
+Content-Type : application/json
+Accept: application/json
+{
+  "categoria_id" : 2
+}
+

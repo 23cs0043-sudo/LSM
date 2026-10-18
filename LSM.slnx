@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/Backend/" />
+  <Folder Name="/Backend/APIS/">
+    <Project Path="WebAPI/WebAPI.csproj" />
+  </Folder>
+  <Folder Name="/Backend/Application/">
+    <Project Path="Common/Common.csproj" />
+    <Project Path="DTO/DTO.csproj" />
+    <Project Path="Interfaces/Interfaces.csproj" />
+    <Project Path="Services/Services.csproj" />
+  </Folder>
+  <Folder Name="/Backend/Domain/">
+    <Project Path="Domain/Domain.csproj" />
+  </Folder>
+  <Folder Name="/Backend/Infraestructure/">
+    <Project Path="Repositorio/Repositorio.csproj" Id="ecfbc715-bc7c-4084-b287-7d083be1eaa1" />
+  </Folder>
+</Solution>
